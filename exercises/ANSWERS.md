@@ -1,6 +1,6 @@
 # Bài làm Ngày 27 · FinOps
 
-Họ tên: Nguyen Huy Thu
+Họ tên: Nguyễn Huy Thứ
 Mã sinh viên: 2A202603356
 
 > Trả lời ngắn gọn, dẫn số liệu bạn chạy được. Câu hỏi đầy đủ nằm trong README của từng bài.
