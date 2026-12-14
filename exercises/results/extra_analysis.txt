@@ -1,0 +1,43 @@
+== Bài 1
+A: model $3.000 tool $0.200 human $12.00 total $15.200 (human 78.9%)
+B: model $0.200 tool $0.200 human $45.00 total $45.400 (human 99.1%)
+break-even human cost = $0.0851
+check: A $0.04218 B $0.04218
+ratio per call 20.0x; per resolved 3.93x
+== Bài 3, human_cost=1.5
+human=0.0: baseline $0.00819 res 98.3%
+   th 0.0: res 81.8% $0.00049
+   th 0.1: res 81.8% $0.00049
+   th 0.2: res 81.8% $0.00049
+   th 0.3: res 81.8% $0.00049
+   th 0.4: res 84.7% $0.00101
+   th 0.5: res 87.4% $0.00145
+   th 0.6: res 90.5% $0.00199
+   th 0.7: res 93.8% $0.00249
+   th 0.8: res 97.1% $0.00388
+   th 0.9: res 98.0% $0.00620
+   th 1.0: res 98.3% $0.00860
+   chosen(gate .90) 0.6 $0.00199 saving 75.6%; unconstrained cheapest th 0.0
+   frontier [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0]
+human=1.5: baseline $0.03413 res 98.3%
+   th 0.0: res 81.8% $0.33423
+   th 0.1: res 81.8% $0.33423
+   th 0.2: res 81.8% $0.33423
+   th 0.3: res 81.8% $0.33423
+   th 0.4: res 84.7% $0.27197
+   th 0.5: res 87.4% $0.21769
+   th 0.6: res 90.5% $0.15945
+   th 0.7: res 93.8% $0.10164
+   th 0.8: res 97.1% $0.04868
+   th 0.9: res 98.0% $0.03681
+   th 1.0: res 98.3% $0.03454
+   chosen(gate .90) 1.0 $0.03454 saving -1.2%; unconstrained cheapest th 1.0
+   frontier [1.0]
+   thresholds where cascade costs more than Sonnet-only: [0.98, 0.99, 1.0]
+== Bài 4
+output share after cache: 49.8%; prefix part 0.00464; suffix 0.00040
+hit 0 cost order-first: $0.02156 vs no-cache $0.02140
+break-even haiku 5m 21.7%, 1h 52.6%
+== Bài 6
+must-keep traces 567/5000 = 11.3% (err/warn 369, slow 176, expensive 45); logs from them 5670
+normal-trace logs kept 2868
